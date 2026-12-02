@@ -362,7 +362,7 @@ src/
   evaluate.py       多条路线统一出表（mAP / 最差类 AP / 漏检 / 过杀 / 延迟）
   bench_latency.py  P50/P95/P99 分段计时 + 线程数扫描
   viz.py            预测框、预处理中间图、热力图、按类挑图
-  make_fake_data.py 合成 NEU-DET（只为跑通管线）
+  make_fake_data.py 合成 NEU-DET
 configs/
   trad_default.yml / cnn_default.yml   默认参数与搜索空间的文档（代码默认值以 CLI 为准）
 scripts/
