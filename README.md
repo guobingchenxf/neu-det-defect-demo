@@ -26,7 +26,7 @@ data/NEU-DET/
 ```
 
 下载：官方入口是东北大学宋克臣/闫云辉的主页；
-也可以从 Kaggle / Roboflow 上搜 "NEU-DET" 找到同源镜像，**只要 `IMAGES + ANNOTATIONS` 这一份**（不是 NEU-CLS）。
+ Kaggle / Roboflow 上可以找到同源镜像，**只要 `IMAGES + ANNOTATIONS` 这一份**（不是 NEU-CLS）。
 
 | 类别 | 含义 | 传统方法的难点 |
 |---|---|---|
@@ -36,8 +36,6 @@ data/NEU-DET/
 | pitted_surface | 密集麻点 | 小目标 + 数量多，连通域会被拆成一堆碎点 |
 | rolled-in_scale | 氧化皮压入 | 边界抖动，形状不规则 |
 | scratches | 划痕 | 方向和纹理相近，容易过杀 |
-
-数据里两件必须先看清的事（它们决定了后面所有结论的边界）：
 
 | 观察 | 数字 | 对评估的影响 |
 |---|---|---|
